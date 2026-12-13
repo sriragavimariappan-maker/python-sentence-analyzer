@@ -1,4 +1,5 @@
 # python-sentence-analyzer
+# python-sentence-analyzer
 
 A small beginner program that runs in the terminal. It takes a sentence and
 reports some details about it, then takes a number and tells you whether it
@@ -23,14 +24,14 @@ is prime.
 2. Open a terminal in the project folder.
 3. Run:
 
-       python3 warmup.py
+        python-sentence-analyzer.py
 
-   On Windows, use `python warmup.py`.
+   On Windows, use `python-sentence-analyzer.py`.
 
 4. Type a sentence and press Enter.
 5. Type a whole number and press Enter.
 
-## output
+## Output
 
     Enter a sentence: I love Python
     Word count: 3
